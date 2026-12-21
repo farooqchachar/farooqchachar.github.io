@@ -1,3 +1,4 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
-export default defineConfig(({ command, isPreview }) => ({ plugins: [react()], base: command === 'build' || isPreview ? '/farooqahmed-portfolio/' : '/' }))
+// Served from the root of https://farooqchachar.github.io/
+export default defineConfig({ plugins: [react()], base: '/' })
