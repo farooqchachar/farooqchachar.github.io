@@ -19,3 +19,8 @@ This is the GitHub user site, so `base` in `vite.config.js` is `/`. Other reposi
 - **Project images:** put them in `public/projects/` and set `image` in `src/data/projects.js`. Knowledge Streams and BusPro have generated covers until you add one. Use `fit:'contain'` for logos.
 - **Colours:** edit the CSS variables at the top of `src/index.css` (`--acc` is the lime accent).
 - To update the CV, replace `public/Farooq-Ahmed-CV.pdf`.
+
+## CV
+`public/Farooq-Ahmed-CV.pdf` is printed from `cv/cv.html`. To change it, edit the HTML, then print it to PDF with Chrome (A4, margins **Default**, **Background graphics** on, headers and footers off), or run:
+
+    "C:/Program Files/Google/Chrome/Application/chrome.exe" --headless --no-pdf-header-footer --allow-file-access-from-files --print-to-pdf=public/Farooq-Ahmed-CV.pdf cv/cv.html

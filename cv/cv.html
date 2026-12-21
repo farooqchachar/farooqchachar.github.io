@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Farooq Ahmed – Principal Software Engineer – CV</title>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=block" rel="stylesheet">
+<style>
+@page { size: A4; margin: 12mm 0 10mm } @page :first { margin-top: 0 }
+* { box-sizing: border-box; margin: 0; padding: 0 }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact }
+body { font: 9.4pt/1.45 Geist, system-ui, sans-serif; color: #1c1f23; width: 210mm }
+a { color: inherit; text-decoration: none }
+:root { --ink: #0b0c0e; --acc: #d4f25a; --olive: #4d6800; --mute: #5c616a; --line: #e3e1da }
+
+header { background: var(--ink); color: #ededea; padding: 13mm 14mm 9mm; display: grid; grid-template-columns: 31mm 1fr; gap: 8mm; align-items: center; position: relative }
+header::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1.6mm; background: var(--acc) }
+.photo { width: 31mm; height: 31mm; border-radius: 50%; object-fit: cover; border: 2px solid var(--acc) }
+h1 { font: 400 32pt/1 "Instrument Serif", serif; letter-spacing: -.3pt }
+.role { font: italic 400 15pt/1.2 "Instrument Serif", serif; color: var(--acc); margin-top: 1.5mm }
+.summary { margin-top: 3mm; color: #c9ccd1; font-size: 9.2pt; max-width: 150mm }
+.contact { display: flex; flex-wrap: wrap; gap: 1.6mm 6mm; padding: 4mm 14mm; border-bottom: 1px solid var(--line); font-size: 8.8pt }
+.contact span { display: inline-flex; gap: 1.6mm; align-items: center }
+.contact b { font-weight: 600; color: var(--olive) }
+
+.cols { display: grid; grid-template-columns: 1fr 58mm; gap: 9mm; padding: 7mm 14mm 10mm }
+h2 { font: 600 8pt/1 Geist, sans-serif; letter-spacing: 1.6pt; text-transform: uppercase; color: var(--ink); padding-bottom: 2mm; margin-bottom: 3.5mm; border-bottom: 1px solid var(--line); position: relative }
+h2::after { content: ""; position: absolute; left: 0; bottom: -1px; width: 10mm; height: 2px; background: var(--olive) }
+section + section { margin-top: 6.5mm }
+
+.job { break-inside: avoid; padding-left: 4mm; border-left: 1px solid var(--line); position: relative; padding-bottom: 4.5mm }
+.job::before { content: ""; position: absolute; left: -1.25mm; top: 1.3mm; width: 2.5mm; height: 2.5mm; border-radius: 50%; background: var(--line) }
+.job.now::before { background: var(--acc); box-shadow: 0 0 0 .7mm #eef8c4 }
+.job:last-child { padding-bottom: 0 }
+.jh { display: flex; justify-content: space-between; gap: 4mm; align-items: baseline }
+h3 { font-size: 10.4pt; font-weight: 600 }
+.when { font-size: 8.3pt; color: var(--mute); white-space: nowrap }
+.co { color: var(--olive); font-weight: 500; font-size: 9.2pt }
+ul { margin-top: 1.6mm; padding-left: 3.6mm }
+li { margin-top: .9mm }
+li::marker { color: var(--olive) }
+.p { font-weight: 600 }
+.lnk { color: var(--olive); border-bottom: 1px solid #c9d98f }
+.earlier p { margin-top: 1.2mm }
+
+aside section + section { margin-top: 6mm } aside section { break-inside: avoid }
+.sk { break-inside: avoid; margin-bottom: 3mm }
+.sk h4 { font-size: 8.3pt; font-weight: 600; color: var(--mute); margin-bottom: 1.2mm }
+.tags { display: flex; flex-wrap: wrap; gap: 1.2mm }
+.tags span { border: 1px solid var(--line); border-radius: 99px; padding: .35mm 2.2mm; font-size: 8.2pt; background: #faf9f6 }
+.plain { list-style: none; padding: 0 }
+.plain li { padding-left: 3.5mm; position: relative }
+.plain li::before { content: ""; position: absolute; left: 0; top: 1.9mm; width: 1.4mm; height: 1.4mm; background: var(--olive); border-radius: 50% }
+.medal { margin-top: 2mm; display: flex; gap: 2.5mm; align-items: center; background: #f4f9de; border: 1px solid #dfeaa8; border-radius: 2mm; padding: 2mm 2.5mm; font-size: 8.6pt }
+.medal i { flex: none; width: 6mm; height: 6mm; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff, #b9bfc4 55%, #7d858b); border: .4mm solid #9aa1a6 }
+.lang div { display: flex; justify-content: space-between; margin-top: 1mm }
+.lang small { color: var(--mute); font-size: 8pt }
+</style></head>
+<body>
+<header>
+  <img class="photo" src="../public/profile.jpg" alt="Farooq Ahmed">
+  <div>
+    <h1>Farooq Ahmed</h1>
+    <p class="role">Principal Software Engineer</p>
+    <p class="summary">Engineer and technical lead with 14+ years designing, scaling and shipping web, backend and e-commerce platforms used across Pakistan, from national ticketing and the country's leading job site to digital banking. Currently leading AI product engineering on RozeeGPT. Known for system design, engineering standards, CI/CD and test automation, and for growing engineers through mentoring and code review.</p>
+  </div>
+</header>
+
+<div class="contact">
+  <span><b>Email</b><a href="mailto:farooqahmedchachar@gmail.com">farooqahmedchachar@gmail.com</a></span>
+  <span><b>Phone</b><a href="tel:+923336793898">+92 333 6793898</a></span>
+  <span><b>Portfolio</b><a href="https://farooqchachar.github.io">farooqchachar.github.io</a></span>
+  <span><b>LinkedIn</b><a href="https://www.linkedin.com/in/farooq-ahmed-2b7a3866/">linkedin.com/in/farooq-ahmed-2b7a3866</a></span>
+  <span><b>GitHub</b><a href="https://github.com/farooqchachar">github.com/farooqchachar</a></span>
+  <span><b>Location</b>Lahore, Pakistan</span>
+</div>
+
+<div class="cols">
+<main>
+  <section>
+    <h2>Experience</h2>
+
+    <div class="job now">
+      <div class="jh"><h3>Principal Software Engineer</h3><span class="when">Dec 2025 – Present</span></div>
+      <p class="co">Naseeb Networks · Lahore</p>
+      <ul>
+        <li>Lead engineering of <a class="lnk p" href="https://www.rozeegpt.ai/">RozeeGPT</a>, an AI assistant for Rozee.pk, Pakistan's number one job site, built on LLM APIs, prompt engineering and retrieval-augmented generation (RAG).</li>
+        <li>Architect AI features end to end: output evaluation, guardrails against hallucinated and unsafe responses, and cost and latency controls.</li>
+        <li>Own CI/CD pipelines, automated unit and integration testing, and code review standards so AI features ship safely and repeatably.</li>
+        <li>Build privacy into AI workflows (PII handling, access control) and mentor engineers on responsible AI-assisted development.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="jh"><h3>Senior Software Engineer (Tech Lead)</h3><span class="when">Aug 2021 – Nov 2025</span></div>
+      <p class="co">Dukan · Lahore</p>
+      <ul>
+        <li>Set architecture and technical direction for <a class="lnk p" href="https://www.dukan.pk/">Dukan</a>'s digital-banking and e-commerce infrastructure for retailers and manufacturers; authored design documents and ADRs aligned with business goals.</li>
+        <li>Built and owned CI/CD pipelines (build, test, static analysis, containerized deploys) and introduced unit, integration and end-to-end testing on payment and order flows.</li>
+        <li>Improved API and MySQL performance through indexing, caching and query tuning.</li>
+        <li>Delivered client platforms including <a class="lnk p" href="https://www.smashlahore.pk/">Smash Burger</a> (online ordering with 7+ payment options across 7 branches) and <a class="lnk p" href="https://knowledge.tech/">Knowledge Streams</a> (corporate IT training).</li>
+        <li>Defined code review and secure-coding standards, mentored engineers, and introduced AI-assisted development (Copilot, ChatGPT, Claude) with guidelines for reviewing AI-generated code.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="jh"><h3>Software Engineer</h3><span class="when">Apr 2015 – Aug 2021</span></div>
+      <p class="co">Naseeb Online Services · Lahore</p>
+      <ul>
+        <li>Built secure booking and payment workflows for <a class="lnk p" href="https://www.easytickets.pk/">EasyTickets</a>, nationwide ticketing for cinemas, buses and events, keeping seat inventory consistent under peak load.</li>
+        <li>Developed backend features for <a class="lnk p" href="https://www.rozee.pk/">Rozee.pk</a>, Pakistan's number one job site, and <span class="p">BusPro</span>, an online point-of-sale for booking and printing tickets.</li>
+        <li>Refactored legacy modules and mentored junior developers through code reviews.</li>
+      </ul>
+    </div>
+
+    <div class="job earlier">
+      <div class="jh"><h3>Software Engineer</h3><span class="when">Apr 2014 – Apr 2015</span></div>
+      <p class="co">One That Matters · Lahore</p>
+      <p>Back-end APIs and CMS for <span class="p">Lovedin</span> (dating app), <span class="p">Parent Connect</span> (email and SMS backup via Gmail APIs) and <a class="lnk p" href="https://www.thinkbrick.com.au/">Think Brick</a> (image processing and distance calculation).</p>
+    </div>
+
+    <div class="job earlier">
+      <div class="jh"><h3>Associate Software Engineer</h3><span class="when">Jun 2012 – Apr 2014</span></div>
+      <p class="co">Emblem Technologies · Lahore</p>
+      <p>CMS and back-end APIs for <a class="lnk p" href="https://www.shoppertown.com/">ShopperTown</a> (Facebook e-commerce game, Flash and HTML5), <span class="p">Motoqlik</span> and <span class="p">ShopBuzz</span>.</p>
+    </div>
+  </section>
+</main>
+
+<aside>
+  <section>
+    <h2>Skills</h2>
+    <div class="sk"><h4>AI engineering</h4><div class="tags"><span>LLM APIs</span><span>RAG</span><span>Prompt engineering</span><span>Evaluation &amp; guardrails</span><span>AI-assisted development</span></div></div>
+    <div class="sk"><h4>Backend</h4><div class="tags"><span>PHP</span><span>Laravel</span><span>Node.js</span><span>Python</span><span>Django</span><span>REST APIs</span><span>Microservices</span></div></div>
+    <div class="sk"><h4>Frontend</h4><div class="tags"><span>React.js</span><span>Vue.js</span><span>JavaScript</span></div></div>
+    <div class="sk"><h4>Data &amp; cloud</h4><div class="tags"><span>MySQL</span><span>AWS</span><span>Docker</span><span>Nginx</span></div></div>
+    <div class="sk"><h4>Quality &amp; delivery</h4><div class="tags"><span>CI/CD</span><span>PHPUnit</span><span>Jest</span><span>Integration &amp; E2E testing</span><span>Git</span></div></div>
+  </section>
+
+  <section>
+    <h2>Leadership</h2>
+    <ul class="plain">
+      <li>Architecture, system design and ADRs</li>
+      <li>Engineering standards and code review</li>
+      <li>Technical roadmapping</li>
+      <li>Mentoring and growing engineers</li>
+      <li>Responsible AI product delivery</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <p class="p">BS Computer Science</p>
+    <p>The Islamia University of Bahawalpur</p>
+    <p class="when">Sep 2007 – Sep 2011</p>
+    <div class="medal"><i></i><span><b>University Silver Medalist</b><br>BS(CS)</span></div>
+  </section>
+
+  <section class="lang">
+    <h2>Languages</h2>
+    <div><span>Urdu</span><small>Full professional</small></div>
+    <div><span>English</span><small>Professional working</small></div>
+    <div><span>Saraiki</span><small>Native</small></div>
+  </section>
+</aside>
+</div>
+</body></html>
